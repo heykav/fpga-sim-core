@@ -1,21 +1,3 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/hud/strip.svg?v=brand">
-  <source media="(prefers-color-scheme: light)" srcset=".github/hud/strip-light.svg?v=brand">
-  <img src=".github/hud/strip.svg?v=brand" width="100%" alt="fpga-sim-core header, part of github.com/heykav">
-</picture>
-
-<p>
-<a href="https://github.com/heykav/fpga-sim-core"><img src="https://img.shields.io/badge/built%20with-C%2B%2B20-B6FF2E?style=for-the-badge&labelColor=090A09&logo=cplusplus" alt="built with: C++20" /></a>
-<a href="https://github.com/heykav/fpga-sim-core/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-see%20LICENSE-00FF66?style=for-the-badge&labelColor=090A09" alt="license: see LICENSE" /></a>
-<a href="https://github.com/heykav"><img src="https://img.shields.io/badge/more-heykav-F4F5F2?style=for-the-badge&labelColor=090A09" alt="more: heykav" /></a>
-</p>
-
-<sub><a href="#build">Build</a> · <a href="#the-measured-in-simulated-cycles-pipeline">The measured-in-simulated-cycles pipeline</a> · <a href="#replaying-real-nasdaq-itch-50-messages">Replaying real NASDAQ ITCH 5.0 messages</a> · <a href="#figures">Figures</a> · <a href="#what-tests-actually-means-here">What "tests" actually means here</a> · <a href="#allocation-audit">Allocation audit</a></sub>
-
-</div>
-
 # fpga-sim-core
 
 <picture>
