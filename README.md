@@ -13,6 +13,13 @@
   <a href="https://github.com/heykav"><img src="https://img.shields.io/badge/More%20by-heykav-161715?style=for-the-badge&labelColor=0d0e0c" alt="More projects by heykav"></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/showreel.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/showreel-light.svg">
+  <img src="docs/img/showreel.svg" width="100%" alt="An animated terminal that walks through fpga-sim-core's pipeline stage by stage, beside an animated sketch of what it does. Decorative, not output.">
+</picture>
+
+
 
 A deterministic C++20 cycle model of a tick-to-trade datapath (wire, PCS,
 MAC framing, ITCH parse, order book, order-flow imbalance, DMA), clocked at
