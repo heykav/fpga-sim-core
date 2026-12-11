@@ -5,6 +5,15 @@
   <img alt="fpga-sim-core banner: a terminal window showing the demo's min 14, median 15, p99 19 and max 20 simulated cycles beside a waveform of the clock, tick_valid and ofi signals from the real VCD trace. Simulated cycles, synthetic input, not a hardware measurement." src="docs/img/hero-light.svg">
 </picture>
 
+<p align="center">
+  <a href="#build"><img src="https://img.shields.io/badge/Run%20locally-Build-161715?style=for-the-badge&labelColor=0d0e0c" alt="Run fpga-sim-core locally"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/heykav/fpga-sim-core/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-view-161715?style=for-the-badge&labelColor=0d0e0c" alt="View the license"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/heykav"><img src="https://img.shields.io/badge/More%20by-heykav-161715?style=for-the-badge&labelColor=0d0e0c" alt="More projects by heykav"></a>
+</p>
+
+
 A deterministic C++20 cycle model of a tick-to-trade datapath (wire, PCS,
 MAC framing, ITCH parse, order book, order-flow imbalance, DMA), clocked at
 322.265625 MHz. One cycle is 1 / 322.265625 MHz = 512/165 ns = 3.10303... ns.
@@ -66,6 +75,12 @@ ctest --test-dir /tmp/fpga-build --output-on-failure
 ```
 
 ## The measured-in-simulated-cycles pipeline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/fpga-tick-to-trade.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/fpga-tick-to-trade-light.svg">
+  <img src="docs/img/fpga-tick-to-trade.svg" width="100%" alt="Tick-to-trade path, a cycle-modelled simulation and not hardware: PCS block decode, MAC framer, ITCH parser, order book, order-flow imbalance, DMA. Timing is simulated.">
+</picture>
 
 `include/pipeline/tick_to_trade.hpp` runs each message of a synthetic ITCH
 stream (`include/pipeline/synthetic_itch.hpp`: 256 `A`/`E`/`X` messages at the
@@ -239,3 +254,16 @@ Zero allocations on these paths says nothing about cache or timing behaviour.
 ---
 
 Made with ❤️ in India by [Krishna Anubhav](https://github.com/heykav).
+
+## More from heykav
+
+Other things I have built, in the same spirit: each README says what the code does not do.
+
+<p align="center">
+<a href="https://github.com/heykav/microprice-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/microprice-rust.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/microprice-rust-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/microprice-rust.svg" width="49%" alt="microprice-rust"></picture></a>
+<a href="https://github.com/heykav/quantdeck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck.svg" width="49%" alt="quantdeck"></picture></a>
+<a href="https://github.com/heykav/vanna"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/vanna.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/vanna-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/vanna.svg" width="49%" alt="vanna"></picture></a>
+<a href="https://github.com/heykav/photoface"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/photoface.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/photoface-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/photoface.svg" width="49%" alt="photoface"></picture></a>
+</p>
+
+<p align="center"><a href="https://github.com/heykav">github.com/heykav</a> · <a href="https://krishnaanubhav.com">krishnaanubhav.com</a> · <a href="https://krishnaanubhav.com/newsletter/">Newsletter</a></p>
